@@ -3,12 +3,24 @@ h1{
     text-align: center;
 }
 img{
+    width: 200px;
+    height: 200px;
     display: grid;
     margin-left: 3cm;
     margin-right: 3cm;
     border-radius: 20px; 
     border: 5px solid rgb(230, 230, 238);  
+    position: relative;
+    left: 50px;
+
 }
 body{
-    background-color:rgb(126, 115, 67);
+    background-color:rgb(240, 238, 230);
+    text-align: right;
+}
+p{
+    color:rgb(183, 63, 63);
+    font-size: 20px;
+    text-align: right;
+    margin-right: 3cm;
 }
